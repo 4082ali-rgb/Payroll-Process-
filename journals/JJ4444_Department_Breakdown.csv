@@ -1,0 +1,94 @@
+*JournalNo,*JournalDate,Memo,*AccountName,Debits,Credits,Description,Name,Location,Class
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,11125.42,,Payroll 12 November 2026,,,0010-ACCOMODATIONS
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,623.94,,Payroll 12 November 2026,,,0010-ACCOMODATIONS
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,263.35,,Payroll 12 November 2026,,,0010-ACCOMODATIONS
+JJ4444,12/11/2026,Department Breakdown,6049 Vacation expense,414.89,,Payroll 12 November 2026,,,0010-ACCOMODATIONS
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,9548.19,,Payroll 12 November 2026,,,0015-HOUSEKEEPING
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,519.99,,Payroll 12 November 2026,,,0015-HOUSEKEEPING
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,226.74,,Payroll 12 November 2026,,,0015-HOUSEKEEPING
+JJ4444,12/11/2026,Department Breakdown,6049 Vacation expense,387.37,,Payroll 12 November 2026,,,0015-HOUSEKEEPING
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,4663.24,,Payroll 12 November 2026,,,0020-PINEWOODS
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,242.99,,Payroll 12 November 2026,,,0020-PINEWOODS
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,112.26,,Payroll 12 November 2026,,,0020-PINEWOODS
+JJ4444,12/11/2026,Department Breakdown,6049 Vacation expense,256.22,,Payroll 12 November 2026,,,0020-PINEWOODS
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,4828.35,,Payroll 12 November 2026,,,0030-COUNTRY STORE
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,263.65,,Payroll 12 November 2026,,,0030-COUNTRY STORE
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,113.41,,Payroll 12 November 2026,,,0030-COUNTRY STORE
+JJ4444,12/11/2026,Department Breakdown,6049 Vacation expense,141.29,,Payroll 12 November 2026,,,0030-COUNTRY STORE
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,8659.32,,Payroll 12 November 2026,,,0050-MANNING PARKS
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,499.68,,Payroll 12 November 2026,,,0050-MANNING PARKS
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,206.17,,Payroll 12 November 2026,,,0050-MANNING PARKS
+JJ4444,12/11/2026,Department Breakdown,6049 Vacation expense,375.08,,Payroll 12 November 2026,,,0050-MANNING PARKS
+JJ4444,12/11/2026,Department Breakdown,6043 Employee Health Benefits,98.90,,Payroll 12 November 2026,,,0050-MANNING PARKS
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,11665.63,,Payroll 12 November 2026,,,0060-ALPINE
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,599.59,,Payroll 12 November 2026,,,0060-ALPINE
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,192.91,,Payroll 12 November 2026,,,0060-ALPINE
+JJ4444,12/11/2026,Department Breakdown,6049 Vacation expense,147.88,,Payroll 12 November 2026,,,0060-ALPINE
+JJ4444,12/11/2026,Department Breakdown,6043 Employee Health Benefits,144.69,,Payroll 12 November 2026,,,0060-ALPINE
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,2569.50,,Payroll 12 November 2026,,,0070-NORDIC
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,139.23,,Payroll 12 November 2026,,,0070-NORDIC
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,58.63,,Payroll 12 November 2026,,,0070-NORDIC
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,23606.23,,Payroll 12 November 2026,,,0080-MAINTENANCE
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,1361.79,,Payroll 12 November 2026,,,0080-MAINTENANCE
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,541.17,,Payroll 12 November 2026,,,0080-MAINTENANCE
+JJ4444,12/11/2026,Department Breakdown,6049 Vacation expense,824.63,,Payroll 12 November 2026,,,0080-MAINTENANCE
+JJ4444,12/11/2026,Department Breakdown,6043 Employee Health Benefits,288.10,,Payroll 12 November 2026,,,0080-MAINTENANCE
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,4846.16,,Payroll 12 November 2026,,,0081-WEDDINGS & BANQUETS
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,281.10,,Payroll 12 November 2026,,,0081-WEDDINGS & BANQUETS
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,113.28,,Payroll 12 November 2026,,,0081-WEDDINGS & BANQUETS
+JJ4444,12/11/2026,Department Breakdown,6049 Vacation expense,117.69,,Payroll 12 November 2026,,,0081-WEDDINGS & BANQUETS
+JJ4444,12/11/2026,Department Breakdown,6043 Employee Health Benefits,393.23,,Payroll 12 November 2026,,,0081-WEDDINGS & BANQUETS
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,2136.00,,Payroll 12 November 2026,,,0085-STAFF HOUSING
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,119.07,,Payroll 12 November 2026,,,0085-STAFF HOUSING
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,48.75,,Payroll 12 November 2026,,,0085-STAFF HOUSING
+JJ4444,12/11/2026,Department Breakdown,6043 Employee Health Benefits,188.33,,Payroll 12 November 2026,,,0085-STAFF HOUSING
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,16273.98,,Payroll 12 November 2026,,,0090-GENERAL & ADMIN
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,420.48,,Payroll 12 November 2026,,,0090-GENERAL & ADMIN
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,151.54,,Payroll 12 November 2026,,,0090-GENERAL & ADMIN
+JJ4444,12/11/2026,Department Breakdown,6049 Vacation expense,89.42,,Payroll 12 November 2026,,,0090-GENERAL & ADMIN
+JJ4444,12/11/2026,Department Breakdown,6043 Employee Health Benefits,820.50,,Payroll 12 November 2026,,,0090-GENERAL & ADMIN
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,10687.14,,Payroll 12 November 2026,,,0091-KITCHEN
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,558.52,,Payroll 12 November 2026,,,0091-KITCHEN
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,189.82,,Payroll 12 November 2026,,,0091-KITCHEN
+JJ4444,12/11/2026,Department Breakdown,6049 Vacation expense,315.17,,Payroll 12 November 2026,,,0091-KITCHEN
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,488.98,,Payroll 12 November 2026,,,0092-BEARS DEN
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,23.65,,Payroll 12 November 2026,,,0092-BEARS DEN
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,11.16,,Payroll 12 November 2026,,,0092-BEARS DEN
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,3384.62,,Payroll 12 November 2026,,,0093-MARKETING
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,117.73,,Payroll 12 November 2026,,,0093-MARKETING
+JJ4444,12/11/2026,Department Breakdown,6043 Employee Health Benefits,120.39,,Payroll 12 November 2026,,,0093-MARKETING
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,5423.08,,Payroll 12 November 2026,,,0094-HUMAN RESOURCES
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,321.84,,Payroll 12 November 2026,,,0094-HUMAN RESOURCES
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,81.95,,Payroll 12 November 2026,,,0094-HUMAN RESOURCES
+JJ4444,12/11/2026,Department Breakdown,6049 Vacation expense,156.92,,Payroll 12 November 2026,,,0094-HUMAN RESOURCES
+JJ4444,12/11/2026,Department Breakdown,6043 Employee Health Benefits,299.40,,Payroll 12 November 2026,,,0094-HUMAN RESOURCES
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,2794.00,,Payroll 12 November 2026,,,0095-ALPINE RENTALS
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,148.86,,Payroll 12 November 2026,,,0095-ALPINE RENTALS
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,66.30,,Payroll 12 November 2026,,,0095-ALPINE RENTALS
+JJ4444,12/11/2026,Department Breakdown,6049 Vacation expense,111.76,,Payroll 12 November 2026,,,0095-ALPINE RENTALS
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,3076.92,,Payroll 12 November 2026,,,0097-INFORMATION TECHNOLOGY (IT)
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,175.95,,Payroll 12 November 2026,,,0097-INFORMATION TECHNOLOGY (IT)
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,70.21,,Payroll 12 November 2026,,,0097-INFORMATION TECHNOLOGY (IT)
+JJ4444,12/11/2026,Department Breakdown,6043 Employee Health Benefits,117.09,,Payroll 12 November 2026,,,0097-INFORMATION TECHNOLOGY (IT)
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,3153.85,,Payroll 12 November 2026,,,0010-ACCOMODATIONS
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,180.53,,Payroll 12 November 2026,,,0010-ACCOMODATIONS
+JJ4444,12/11/2026,Department Breakdown,6047 EI Expense -,7.31,,Payroll 12 November 2026,,,0010-ACCOMODATIONS
+JJ4444,12/11/2026,Department Breakdown,6043 Employee Health Benefits,210.25,,Payroll 12 November 2026,,,0010-ACCOMODATIONS
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,3423.08,,Payroll 12 November 2026,,,0020-PINEWOODS
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,136.92,,Payroll 12 November 2026,,,0020-PINEWOODS
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,1653.85,,Payroll 12 November 2026,,,0050-MANNING PARKS
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,58.49,,Payroll 12 November 2026,,,0050-MANNING PARKS
+JJ4444,12/11/2026,Department Breakdown,6043 Employee Health Benefits,129.46,,Payroll 12 November 2026,,,0050-MANNING PARKS
+JJ4444,12/11/2026,Department Breakdown,6050 Wages & Salaries -,3643.88,,Payroll 12 November 2026,,,0060-ALPINE
+JJ4444,12/11/2026,Department Breakdown,6046 CPP Expense -,168.88,,Payroll 12 November 2026,,,0060-ALPINE
+JJ4444,12/11/2026,Department Breakdown,6043 Employee Health Benefits,129.43,,Payroll 12 November 2026,,,0060-ALPINE
+JJ4444,12/11/2026,Department Breakdown,6007 Utilities (DS),,9220.00,Payroll 12 November 2026,,,
+JJ4444,12/11/2026,Department Breakdown,2024 Staff Deposits,,600.00,Payroll 12 November 2026,,,
+JJ4444,12/11/2026,Department Breakdown,2016 Wages Payable,,102006.53,Payroll 12 November 2026,,,
+JJ4444,12/11/2026,Department Breakdown,2017 Federal Income Tax Payable,,17429.89,Payroll 12 November 2026,,,
+JJ4444,12/11/2026,Department Breakdown,2014 CPP Payable,,13925.76,Payroll 12 November 2026,,,
+JJ4444,12/11/2026,Department Breakdown,2013 EI Payable,,4208.48,Payroll 12 November 2026,,,
+JJ4444,12/11/2026,Department Breakdown,2015 RRSP Payable,,1243.81,Payroll 12 November 2026,,,
+JJ4444,12/11/2026,Department Breakdown,6043 Employee Health Benefits,,4712.88,Payroll 12 November 2026,,,
+JJ4444,12/11/2026,Department Breakdown,2016 Wages Payable,101612.60,,Payroll 12 November 2026,,,
+JJ4444,12/11/2026,Department Breakdown,1004 Envision Bank Account,,101612.60,Payroll 12 November 2026,,,
